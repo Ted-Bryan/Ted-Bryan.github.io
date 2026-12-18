@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>BF</title>
+  <style>
+    .cube { fill: #17191e; }
+    .letters { fill: #fff; }
+    @media (prefers-color-scheme: dark) {
+      .cube { fill: #fff; }
+      .letters { fill: #17191e; }
+    }
+  </style>
+  <path class="cube" d="M28.3 3.5 Q32 1.4 35.7 3.5 L55.3 14.8 Q60 17.5 60 22.8 V41.2 Q60 46.5 55.3 49.2 L35.7 60.5 Q32 62.6 28.3 60.5 L8.7 49.2 Q4 46.5 4 41.2 V22.8 Q4 17.5 8.7 14.8 Z"/>
+  <g class="letters" fill-rule="evenodd">
+    <path transform="matrix(1 .57735 0 1 8.5 21.75)" d="M0 0 H10.7 Q18.1 0 18.1 6.3 Q18.1 9.8 15.3 11.1 Q19 12.4 19 16.6 Q19 23 11.1 23 H0 Z M5.3 4.8 V9.1 H10.1 Q12.9 9.1 12.9 6.9 Q12.9 4.8 10.1 4.8 Z M5.3 13.7 V18.2 H10.7 Q13.6 18.2 13.6 15.9 Q13.6 13.7 10.7 13.7 Z"/>
+    <path transform="matrix(1 -.57735 0 1 36.5 32.71965)" d="M4.8 0 H19 V5 H6.2 Q5.3 5 5.3 5.9 V9.5 H16.9 V14.4 H5.3 V23 H0 V5.3 Q0 0 4.8 0 Z"/>
+  </g>
+</svg>
